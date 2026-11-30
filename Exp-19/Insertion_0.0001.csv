@@ -1,0 +1,13 @@
+Dependant,Referenced
+"[metadata_updated.csv.item_id]","[metadata.csv.item_id]"
+"[metadata.csv.item_id]","[metadata_updated.csv.item_id]"
+"[ratings.csv.rating]","[metadata_updated.csv.avgRating]"
+"[survey_answers.csv.item_id]","[metadata_updated.csv.item_id]"
+"[survey_answers.csv.item_id]","[ratings.csv.item_id]"
+"[survey_answers.csv.item_id]","[reviews.csv.item_id]"
+"[survey_answers.csv.tag_id]","[tag_count.csv.tag_id]"
+"[survey_answers.csv.tag_id]","[tags.csv.id]"
+"[tag_count.csv.tag_id]","[survey_answers.csv.tag_id]"
+"[tag_count.csv.tag_id]","[tags.csv.id]"
+"[tags.csv.id]","[survey_answers.csv.tag_id]"
+"[tags.csv.id]","[tag_count.csv.tag_id]"
