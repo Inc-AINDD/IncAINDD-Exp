@@ -11,14 +11,14 @@ We compare AINDD with `A-DeMarchi`, `A-SPIDER`, `BINDER`, and `SPIND` in our exp
 
 # IncAINDD
 
-We compare IncAINDD with the exact incremental IND discovery method proposed by Shaabani and Meinel in *Incrementally updating unary inclusion dependencies in dynamic data* (2019). Since we could not find publicly available source code for this method, we independently implemented it based on the paper.
+We compare IncAINDD with the exact incremental IND discovery method proposed by Shaabani and Meinel in *Incrementally updating unary inclusion dependencies in dynamic data* (2019). Since we could not find publicly available source code for this method, we independently implemented it based on the paper and refer to our implementation as `IncExact`.
 
-Our implementation is available in the `ExactIND` folder of this repository.
+Our implementation is available in the [IncExact folder](https://github.com/Inc-AINDD/IncAINDD-Exp/tree/main/IncExact) of this repository.
 
 # Datasets
 The datasets used in our original experiments are available at [AINDD-Exp](https://github.com/A-IND/AINDD-Exp).
 
-We additionally use [T2D](https://github.com/UMR-Big-Data-Analytics/Partial-Inclusion-Dependencies/tree/main/data/T2D) and [WebTables](https://github.com/UMR-Big-Data-Analytics/Partial-Inclusion-Dependencies/tree/main/data/WebTables) for the comparison with SPIND, and the [DBA Stack Exchange dataset](https://archive.org/download/stackexchange/dba.stackexchange.com.7z) to evaluate IncAINDD under temporal updates.
+We additionally use the [DBA Stack Exchange dataset](https://archive.org/download/stackexchange/dba.stackexchange.com.7z) to evaluate IncAINDD under temporal updates.
 
 
  Due to file size limitations, this repository includes only a few example incremental datasets for testing IncAINDD and comparing its performance with the batch approach. Additional datasets can be prepared in the same format. We also provide a script for generating incremental datasets in the `Data_generation` folder.
