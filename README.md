@@ -66,4 +66,4 @@ The datasets and experimental results for Exp17–19 in Section 7.4,“Effective
 
 - `Exp-17`: The `Del_results` and `Ins_results` folders contain the discovered AINDs for eight datasets under deletion and insertion semantics, respectively.
 - `Exp-18`: This folder contains the meaningful INDs identified in GENOME and the AINDs discovered under both semantics at different thresholds.
-- `Exp-19`: The datasets are available [here](https://github.com/A-IND/AINDD-Exp/tree/main/Datasets/Exp-6).
+- `Exp-19`: This folder contains the CENSUS datasets with injected errors used to evaluate AIND discovery under different error types.
